@@ -1,0 +1,5 @@
+### Solve the Actual Problem
+It is important to solve the actual problem. Solving a problem other than the one that was stated is a fail. Misunderstanding the problem is very likely if it has similarities to a problem you've seen before -- there is a powerful tendency for us to relate what we're currently seeing to something we've seen in the past. Enumerate the takeaways from the problem description, expressed in your own words, and check them with the interviewer before proceeding to solve the problem.
+
+### Visualize the Problem
+In an interview setting, we must be as efficient as possible. We don't have time within a 45-minute period to make mistakes we don't have to make. Work through the solution for the problem for representative cases -- visually. Usually, to arrive at the optimal solution for a problem, there is an insight -- a trick -- we must discover that is easy to spot visually and difficult to spot otherwise.
