@@ -20,7 +20,7 @@ Pseudocode is useful when working on the recursive, loop, and branch structures 
 High-level constructs, such as sliding windows, can just be invoked in prose as opposed to actually being implemented.
 
 ### Courage
-When all you have is a half-baked idea, take a leap of faith and pursue it until it works out or fails -- then do it again. It takes courage to solve problems.
+When all you have is a half-baked idea, take a leap of faith and pursue it until it works out or fails. If it failed, do it again. It takes courage to solve problems.
 
 Richard Hamming on Claude Shannon:
 
