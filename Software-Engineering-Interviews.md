@@ -6,3 +6,8 @@ Be vigilant when something seems similar to something you've seen in the past. I
 
 ### Visualize the Problem
 In an interview setting, we must be as efficient as possible. We don't have time within a 45-minute period to make mistakes we don't have to make. Work through the solution for the problem for representative cases -- visually. Usually, to arrive at the optimal solution for a problem, there is an insight -- a trick -- we must discover that is easy to spot visually and difficult to spot otherwise.
+
+### The Role of the Naive Solution
+Implementing the naive algorithm helps to understand the problem as well as the problem domain, which could help with coming up with the optimal solution. It also helps to have a working solution that can be inspected for areas to improve. For example, you can inspect the naive algorithm for where duplicate work is being done and then figure out how to eliminate it in a subsequent iteration of the solution.
+
+But implement the naive solution in pseudocode since it'll be thrown out anyway.
