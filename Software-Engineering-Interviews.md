@@ -8,9 +8,9 @@ Be vigilant when something seems similar to something you've seen in the past. I
 In an interview setting, we must be as efficient as possible. We don't have time within a 45-minute period to make mistakes we don't have to make. Work through the solution for the problem for representative cases -- visually. Usually, to arrive at the optimal solution for a problem, there is an insight -- a trick -- we must discover that is easy to spot visually but difficult to spot otherwise.
 
 ### The Role of the Naive Solution
-Implementing the naive algorithm helps to understand the problem as well as the problem domain, which could help with coming up with the optimal solution. It also helps to have a working solution that can be inspected for areas to improve. For example, you can inspect the naive algorithm for where duplicate work is being done and then figure out how to eliminate it in a subsequent iteration of the solution.
+Implementing the naive algorithm helps to understand the problem as well as the problem domain, which could help with coming up with the optimal solution. It also helps to have a working solution that can be inspected for areas that can be improved. For example, you can inspect the naive algorithm for where duplicate work is being done and then figure out how to eliminate it in a subsequent iteration of the solution.
 
-But implement the naive solution in pseudocode since it'll be thrown out anyway.
+Implement the naive solution in pseudocode since it'll be thrown out anyway.
 
 ### Pseudocode
 Pseudocode is mostly written in prose, but it should contain the actual variables, function calls, branches, and loops. For the function calls, the arguments should be spelled out precisely. For loops, you don't have to spell out exactly how to increment the iteration variables, but the nesting of the loops and what the iteration variables are should be clear. Loop or branch conditions can be written in prose, which avoids having to get the boundary conditions right until you're ready to write actual code.
