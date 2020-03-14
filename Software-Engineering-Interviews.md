@@ -15,7 +15,7 @@ But implement the naive solution in pseudocode since it'll be thrown out anyway.
 ### Pseudocode
 Pseudocode is mostly written in prose, but it should contain the actual variables, function calls, branches, and loops. For the function calls, the arguments should be spelled out precisely. For loops, you don't have to spell out exactly how to increment the iteration variables, but the nesting of the loops and what the iteration variables are should be clear. Loop or branch conditions can be written in prose, which avoids having to get the boundary conditions right until you're ready to write actual code.
 
-Pseudocode can be used to work out the high-level structure of the solution, which includes the recursive, loop, and branch structures, while sidestepping the friction of working out low-level implementation details, which often simply fall into place once the high-level structure has been figured out. Pseudocode also gives an idea of what helper functions would be, well, helpful to have.
+Pseudocode can be used to work out the high-level structure of the solution, which includes the recursive, loop, and branch structures, while sidestepping the friction of working out low-level implementation details, which often simply fall into place anyway once the high-level structure has been figured out. Pseudocode also gives an idea of what helper functions would be, well, helpful to have.
 
 High-level constructs, such as sliding windows, can just be invoked in prose without actually being implemented.
 
