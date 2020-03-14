@@ -13,11 +13,11 @@ Implementing the naive algorithm helps to understand the problem as well as the 
 But implement the naive solution in pseudocode since it'll be thrown out anyway.
 
 ### Pseudocode
-Pseudocode is mostly written in prose, but it should contain the actual variables, function calls, branches, and loops. For the function calls, the arguments should be spelled out precisely. For loops, you don't have to spell out exactly how to increment the iteration variables, but the nesting of the loops and what the iteration variables are should be clear. Loop or branch conditions can be written in prose, which punts on having to get the boundary conditions right until you're ready to write actual code.
+Pseudocode is mostly written in prose, but it should contain the actual variables, function calls, branches, and loops. For the function calls, the arguments should be spelled out precisely. For loops, you don't have to spell out exactly how to increment the iteration variables, but the nesting of the loops and what the iteration variables are should be clear. Loop or branch conditions can be written in prose, which avoids having to get the boundary conditions right until you're ready to write actual code.
 
-Pseudocode is useful when working on the recursive, loop, and branch structures without having to worry about little details. Often, these are the cruces of the problem, and once they've been figured out, the remainder of the solution simply fall into place. Pseudocode also gives an idea of what helper functions might be useful to implement.
+Pseudocode is useful for working out the high-level structure of the solution, which includes the recursive, loop, and branch structures, without having to work out the little details. Often, the details simply fall into place once the high-level structure has been figured out. Pseudocode also gives an idea of what helper functions might be useful to implement.
 
-High-level constructs, such as sliding windows, can just be invoked in prose as opposed to actually being implemented.
+High-level constructs, such as sliding windows, can just be invoked in prose without actually being implemented.
 
 ### Courage
 When all you have is a half-baked idea, take a leap of faith and pursue it until it works out or fails. If it fails, do it again. It takes courage to solve problems.
