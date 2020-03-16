@@ -1,3 +1,7 @@
+### Prioritization
+On choosing practice problems
+* Xiaohan Zeng: "Go for the hard ones. After those all the rest become easy." [Source](https://medium.com/@XiaohanZeng/i-interviewed-at-five-top-companies-in-silicon-valley-in-five-days-and-luckily-got-five-job-offers-25178cf74e0f)
+
 ### Solve the Actual Problem
 
 Enumerate the takeaways from the problem description, expressed in your own words or shorthand, and double-check them with the interviewer before attempting the problem.
