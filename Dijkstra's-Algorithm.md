@@ -1,3 +1,4 @@
+# Correctness Proof
 ## Notation
 Let `G` denote the input graph. Per convention, let `V` and `E` denotes the sets of vertices and edges respectively.
 
