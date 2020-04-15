@@ -1,4 +1,4 @@
-# Notation
+## Notation
 Let `G` denote the input graph. Per convention, let `V` and `E` denotes the sets of vertices and edges respectively.
 
 Let `ORIGIN` denote the origin vertex.
@@ -9,15 +9,15 @@ For a vertex `x`:
 * Let `ShortestKnownPath(x)` denote a path from `ORIGIN` to `x` with the minimum observed distance.
 * Let `MinEdge(x, y)` denote the shortest edge between vertices `x` and `y`.
 
-# Setup
+## Setup
 
 Consider the following situation. There is a set of vertices, which we will refer to as `X`. The shortest path for each vertex in `X` is known, and accordingly, `MinObservedDistance(x) == ActualMinDistance(x)` for each vertex `x` in `X`.
 
-# The Move
+## Adding a New Vertex
 
 The algorithm is applied. It chooses an edge `MinEdge(u, v)` that crosses the boundary from `X` to `V - X` so as to minimize `ActualMinDistance(v) + Length(MinEdge(u, v))`. Then it sets `MinObservedDistance(v)` to this quantity and adds `w` to `X`.
 
-# Claim
+## Analysis
 
 I claim that `MinObservedDistance(v) == ActualMinDistance(v)`, which would make the path constructed by taking `ShortestKnownPath(v)` and appending `MinEdge(u, v)` one of the shortest paths from `ORIGIN` to `v`.
 
@@ -39,7 +39,7 @@ We know that distances are non-negative, so `Path[1].Segment(b, v).Length >= 0`.
 
 So any path from `ORIGIN` to `v` is no shorter than `MinObservedDistance(v)`, meaning `MinObservedDistance(v) = ActualMinDistance(v)`.
 
-# Induction
-We know that, if we are given a set `X` in which `ActualMinDistance(x) = MinObservedDistance(x)`, the property will be maintained after the next vertex is added by algorithm... which puts us in the same situation again. So as long as we somehow construct an `X` with the aforesaid property, the property will be maintained through all additions of vertices to `X` by the algorithm.
+## Conclusion
+We now know that, if we are given a set `X` in which `ActualMinDistance(x) = MinObservedDistance(x)`, the property will be maintained after the next vertex is added by algorithm... which puts us in the same situation again. So as long as we somehow construct an `X` with the aforesaid property, the property will be maintained through all additions of vertices to `X` by the algorithm.
 
 Let `X` be initialized to a set containing just `ORIGIN` with `MinObservedDistance(ORIGIN) = 0`. `ActualMinDistance(ORIGIN) = 0` so the property holds, and by the previous reasoning, the property will be maintained through future additions to `X` by the algorithm.
