@@ -8,7 +8,7 @@ For a vertex `x`:
 * Let `ActualMinDistance(x)` denote the minimum distance of all paths in the graph from `ORIGIN` to x.
 * Let `MinObservedDistance(x)` denote the minimum distance of all known paths.
 * Let `ShortestKnownPath(x)` denote a path from `ORIGIN` to `x` with the minimum observed distance.
-* Let `MinEdge(x, y)` denote the shortest edge between vertices `x` and `y`.
+* Let `MinEdge(x, y)` denote the shortest edge between vertices `x` and `y`. If there are several options, it represents an unspecified one.
 
 ## Setup
 
