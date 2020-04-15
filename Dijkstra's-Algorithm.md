@@ -22,7 +22,7 @@ The algorithm is applied. It chooses an edge `MinEdge(u, v)` that crosses the bo
 
 I claim that `MinObservedDistance(v) == ActualMinDistance(v)`, which would make the path constructed by taking `ShortestKnownPath(v)` and appending `MinEdge(u, v)` one of the shortest paths from `ORIGIN` to `v`.
 
-To see why, consider any other path `Path[1]` from `ORIGIN` to `v`. (We'll call the previous path `Path[0]`.) At some point along this path, since `ORIGIN` is in `X`, there has to be an edge that crosses the boundary between `X` and `V - X`. Let's call this edge `Path[1].Segment(a, b)`. Then the length of this path can be expressed as:
+To see why, consider any other path `Path[1]` from `ORIGIN` to `v`. (We'll call the previous path `Path[0]`.) At some point along this path, since `ORIGIN` is in `X`, there has to be an edge that crosses the boundary between `X` and `V - X`. Let's denote this edge `Path[1].Segment(a, b)`. Then the length of this path can be expressed as:
 
 `Path[1].Length = Path[1].Segment(ORIGIN, a).Length + Path[1].Segment(a, b).Length + Path[1].Segment(b, w).Length`
 
