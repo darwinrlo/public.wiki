@@ -40,4 +40,6 @@ We know that distances are non-negative, so `Path[1].Segment(b, v).Length >= 0`.
 So any path from `ORIGIN` to `v` is no shorter than `MinObservedDistance(v)`, meaning `MinObservedDistance(v) = ActualMinDistance(v)`.
 
 # Induction
-We know that if we are given a set `X` with this property the algorithm's choice for the next vertex to add will maintain the property. We are then in the same situation.
+We know that, if we are given a set `X` in which `ActualMinDistance(x) = MinObservedDistance(x)`, the property will be maintained after the next vertex is added by algorithm... which puts us in the same situation again. So as long as we somehow achieve an X with the aforesaid property, the property will be maintained with each addition of a new vertex by the algorithm.
+
+Let `X` be initialized to a set containing just `ORIGIN` with `MinObservedDistance(ORIGIN) = 0`. `ActualMinDistance(ORIGIN) = 0` so the property holds, and the property will be maintained through future additions to `X` by the algorithm.
