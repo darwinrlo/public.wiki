@@ -15,12 +15,26 @@ Consider the following situation. There is a set of vertices, which we will refe
 
 # The Move
 
-The algorithm is applied. It chooses an edge `MinEdge(v, w)` that crosses the boundary from `X` to `V - X` so as to minimize `ActualMinDistance(v) + Length(MinEdge(v, w))`. Then it sets `MinObservedDistance(w)` to this quantity and adds `w` to `X`.
+The algorithm is applied. It chooses an edge `MinEdge(u, v)` that crosses the boundary from `X` to `V - X` so as to minimize `ActualMinDistance(v) + Length(MinEdge(u, v))`. Then it sets `MinObservedDistance(v)` to this quantity and adds `w` to `X`.
 
 # Claim
 
-I claim that `MinObservedDistance(w) == ActualMinDistance(w)`, which would make the path constructed by taking `ShortestKnownPath(v)` and appending `MinEdge(v, w)` one of the shortest paths from `ORIGIN` to `w`.
+I claim that `MinObservedDistance(v) == ActualMinDistance(v)`, which would make the path constructed by taking `ShortestKnownPath(v)` and appending `MinEdge(u, v)` one of the shortest paths from `ORIGIN` to `v`.
 
-To see why, consider any other path `P[1]` from `ORIGIN` to `w`. At some point along this path, since `ORIGIN` is in `X`, there has to be an edge that crosses the boundary between `X` and `V - X`. Let's call this edge `Path[1].Segment(a, b)`. Then the length of this path can be expressed as:
+To see why, consider any other path `Path[1]` from `ORIGIN` to `v`. (We'll call the previous path `Path[0]`.) At some point along this path, since `ORIGIN` is in `X`, there has to be an edge that crosses the boundary between `X` and `V - X`. Let's call this edge `Path[1].Segment(a, b)`. Then the length of this path can be expressed as:
 
 `Path[1].Length = Path[1].Segment(ORIGIN, a).Length + Path[1].Segment(a, b).Length + Path[1].Segment(b, w).Length`
+
+By setup, `a` was part of `X` before `v` was added, and hence, `MinObservedDistance(a) = ActualMinDistance(a)`. So `MinObservedDistance(a) <= Path[1].Segment(ORIGIN, a)`. So:
+
+`Path[1].Length >= Path[1].Segment(ORIGIN, a).Length + Path[1].Segment(a, b).Length + Path[1].Segment(b, v).Length`
+
+Note also that `(a, b)` was not chosen by the algorithm in the selection, which chose `(u, v)` instead. This means that `MinObservedDistance(v) <= MinObservedDistance(b)`. So:
+
+`Path[1].Length >= MinObservedDistance(v) + Path[1].Segment(b, v).Length`
+
+We know that distances are non-negative, so `Path[1].Segment(b, v).Length >= 0`. And we have:
+
+`Path[1].Length >= MinObservedDistance(v)`
+
+So any path from `ORIGIN` to `v` is no shorter than `MinObservedDistance(v)`, meaning `MinObservedDistance(v) = ActualMinDistance(v)`.
