@@ -23,4 +23,4 @@ I claim that `MinObservedDistance(w) == ActualMinDistance(w)`, which would make 
 
 To see why, consider any other path `P[1]` from `ORIGIN` to `w`. At some point along this path, since `ORIGIN` is in `X`, there has to be an edge that crosses the boundary between `X` and `V - X`. Let's call this edge `Path[1].Segment(a, b)`. Then the length of this path can be expressed as:
 
-`Length(Path[1]) = Length(Path[1].Segment(ORIGIN, a)) + Length(Path[1].Segment(a, b)) + Length(Path[1].Segment(b, w))`
+`Path[1].Length = Path[1].Segment(ORIGIN, a).Length + Path[1].Segment(a, b).Length + Path[1].Segment(b, w).Length`
