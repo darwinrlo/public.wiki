@@ -18,7 +18,7 @@ Due to the proliferation of interview prep products out there, the field has def
 
 At least I hope this to be true ー admittedly, everything in this essay is unproven: My interviews with Google and Facebook are on May 19th and June 2nd respectively. I'm being recruited to be a Level 5 SWE, but I'm shooting for Level 6. Wish me luck!
 
-### References
+### Footnotes
 
 [1] Xiaohan Zeng: "But rather than doing all 600 problems on Leetcode, cover all types and spend time understanding each problem thoroughly. I did around 70 problems in total and felt that was enough for me. My thought is that if 70 problems isn’t helpful then you may not be doing it right and 700 won’t be helpful either." [Source](https://medium.com/@XiaohanZeng/i-interviewed-at-five-top-companies-in-silicon-valley-in-five-days-and-luckily-got-five-job-offers-25178cf74e0f)
 
