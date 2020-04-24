@@ -26,7 +26,7 @@ At least I hope this to be true ー admittedly, everything in this essay is unpr
 
 [3] Cal Newport: "Given a complicated example of a certain type of problem, a good TEQ might have you provide detailed annotation on each step; explaining the logic behind each." [Source](https://www.calnewport.com/blog/2007/09/04/monday-master-class-use-technical-explanation-questions-when-studying-for-technical-classes/)
 
-[4] Ben Lynn: "I'm fortunate I’ve always intuitively known how to attempt problems that I have no idea how to start. Well, 'no idea' is inaccurate: I usually have some ideas, it's just that they seem unlikely to work. But I'll pursue them anyway, and with luck, understand more about the problem. With even more luck, this leads to more ideas, which eventually crack open the problem." [Source](https://crypto.stanford.edu/~blynn/haskell/solve.html)
+[4] Ben Lynn: "I'm fortunate I've always intuitively known how to attempt problems that I have no idea how to start. Well, 'no idea' is inaccurate: I usually have some ideas, it's just that they seem unlikely to work. But I'll pursue them anyway, and with luck, understand more about the problem. With even more luck, this leads to more ideas, which eventually crack open the problem." [Source](https://crypto.stanford.edu/~blynn/haskell/solve.html)
 
 [5] Xiaohan Zeng: "Go for the hardest ones. After those the rest all become easy." [Source](https://medium.com/@XiaohanZeng/i-interviewed-at-five-top-companies-in-silicon-valley-in-five-days-and-luckily-got-five-job-offers-25178cf74e0f)
 
