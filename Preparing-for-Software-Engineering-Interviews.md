@@ -1,6 +1,6 @@
 ### Introduction
 
-There are two things that you need to develop to pass (and perhaps even ace!) the coding sections of a software engineering interview: your intuition and your problem-solving skills. Your intuition is responsible for the formation of hunches, and hunches are the raw materials needed for the construction of possible solutions by vigorous execution of a high-quality problem-solving regime. In the context of software engineering interviews, these two things ー your intuition and problem-solving skills ー are efficiently, effectively, and sufficiently developed by three activities that will now be expounded.
+There are two things that you need to develop to pass (and perhaps even ace!) the coding sections of a software engineering interview: your intuition and your problem-solving skills. Your intuition is responsible for the formation of hunches, and hunches are the raw materials that are needed for the construction of possible solutions by vigorous execution of a high-quality problem-solving regime. In the context of software engineering interviews, these two things ー your intuition and problem-solving skills ー are efficiently, effectively, and sufficiently developed by three activities that will now be expounded.
 
 ### Developing Your Intuition
 
