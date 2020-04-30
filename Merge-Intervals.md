@@ -13,8 +13,8 @@ The last interval is processed in the last iteration of the loop. There are two 
 
 #### Why does sorting the intervals by start put overlapping intervals next to each other?
 
-Say we have intervals A and C and they overlap. Then if there is an interval B in between A and C, it also overlaps with A and C.
+Say we have intervals A and C and they overlap. Then if there is an interval B in between A and C, it also overlaps with A.
 
-Proof. If B is between A and C, it means that B.start >= A.start and B.start <= C.start. We know that A and C overlap so C.start <= A.end. Since B.start <= C.start and C.start <= A.end, B.start <= A.end, which along with B.start >= A.start means B overlaps with A.
+Proof. If B is between A and C, it means that B.start >= A.start and B.start <= C.start. We know that A and C overlap so C.start <= A.end. Since B.start <= C.start and C.start <= A.end, B.start <= A.end, which along with B.start >= A.start means B overlaps with A. (Note that B doesn't necessarily overlap with C.)
 
 Say we have intervals A, B, and C. Then if B does not overlap with either A or C, A does not overlap with C.
