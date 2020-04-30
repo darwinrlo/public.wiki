@@ -13,6 +13,6 @@ The last interval is processed in the last iteration of the loop. There are two 
 
 #### Why does sorting the intervals by start put overlapping intervals next to each other?
 
-Intervals A and C overlap. If there is an interval B in between A and C, then it also overlaps with A and C.
+Say we have intervals A and C and they overlap. Then if there is an interval B in between A and C, it also overlaps with A and C.
 
-There exist intervals A, B, and C. If B does not overlap with either A or C, then A does not overlap with C.
+Say we have intervals A, B, and C. Then if B does not overlap with either A or C, A does not overlap with C.
