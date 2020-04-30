@@ -7,6 +7,6 @@ Let the first interval of the sorted list be the working interval.
 
 Iterate through the remaining intervals. If an interval overlaps with the working interval, push out the end of the working interval if needed to encompass the interval. If we come across an interval that does not overlap with the working interval, add the working interval to the results list and set the new interval as the working interval.
 
-#### Why do we need to add the working interval after the loop?
+#### After the loop completes, has the working interval been added to the results list?
 
 The last interval is processed in the last iteration of the loop. There are two possibilities: Either the last interval overlaps with the working interval or it doesn't. If it does, then the working interval is updated in the last loop iteration and needs to be added to the results list after the loop completes. If it does not, then the working interval is added to the results list and the last interval is set to be the working interval in the last loop iteration, which will need to be added after the loop completes. In either case, the working interval at the termination of the loop needs to be added to the results list.
