@@ -1,5 +1,7 @@
 [LeetCode: Merge Intervals](https://leetcode.com/problems/merge-intervals/)
 
+[Solution](https://repl.it/@thefireskater/Merge-Intervals)
+
 #### Algorithm
 Sort the intervals by start time. This puts overlapping intervals next to each other.
 
