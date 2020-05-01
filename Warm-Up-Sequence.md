@@ -1,3 +1,9 @@
+[Python](https://repl.it/@thefireskater/Python)
+* Slicing a sequence (such as a list)
+* Replacing a slice of a sequence
+
+Sorting and searching
+
 Lists
 
 Heaps
