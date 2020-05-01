@@ -14,8 +14,12 @@ Top-level: solve(nums, startIndex, S/2)
 
 solve(nums, startIndex, targetSum) is true if solve(nums, startIndex+1, targetSum) or solve(nums, startIndex+1, targetSum - nums[startIndex]). The former explores the option of excluding num[startIndex] from the subset we're constructing. The latter explores the option of including num[startIndex].
 
-### Bottom-Up Solution Building
+### Top-Down Solution Building
+In the call tree, a value for startIndex appears at most twice.
 
+So solve(nums, startIndex, targetSum) for a given value of startIndex and targetSum appears in the call tree at most twice. Each value of targetSum appears with a given value of startIndex at most twice. So the time complexity is O(S/2 * len(nums) * 2) or just O(S * len(nums)).
+
+### Bottom-Up Solution Building
 
 #### General Case
 
