@@ -1,8 +1,22 @@
 [LeetCode](https://leetcode.com/problems/partition-equal-subset-sum/)
 
-Let S = sum(nums). And let the top-level target sum be S/2. (If S is odd, then it is not possible to divide the array into two sub-arrays with the same sum.)
+Let S = sum(nums).
+
+### Notes
+* The target sum for the top-level problem is S/2.
+* We only need to show that we can construct a subset of size S/2 with the top-level target sum. We can infer that the complement of the subset has a sum of S/2. (I believe we can make this assumption because the elements are given to be positive.)
+* If S is odd, then there is no solution. At best, we'll have two partitions whose sums have a difference of 1.
+* The base case for the recursive solution is when startIndex == len(nums)-1. The base case is true iff nums[startIndex] == targetSum.
+* When dividing S by 2, use // to get an integer. Non-integers cannot be used as indices.
+
+### Recursive
+Top-level: solve(nums, startIndex, S/2)
+
+solve(nums, startIndex, targetSum) is true if solve(nums, startIndex+1, targetSum) or solve(nums, startIndex+1, targetSum - nums[startIndex]). The former explores the option of excluding num[startIndex] from the subset we're constructing. The latter explores the option of including num[startIndex].
 
 ### Bottom-Up Solution Building
+
+
 #### General Case
 
 dp[i][j] if dp[i-1][j] or dp[i-1][j - nums[i]]. In the former case, the target sum j can be achieved by excluding nums[i]. In the latter case, the target sum j can be achieved by including nums[i].
