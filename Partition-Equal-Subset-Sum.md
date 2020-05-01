@@ -6,7 +6,7 @@ Let S = sum(nums).
 * The target sum for the top-level problem is S/2.
 * We only need to show that we can construct a subset of size S/2 with the top-level target sum. We can infer that the complement of the subset has a sum of S/2. (I believe we can make this assumption because the elements are given to be positive.)
 * If S is odd, then there is no solution. At best, we'll have two partitions whose sums have a difference of 1.
-* The base case for the recursive solution is when startIndex == len(nums)-1. The base case is true iff nums[startIndex] == targetSum.
+* The base case for the recursive solution is when startIndex == len(nums)-1. The base case is true iff nums[startIndex] == targetSum. If the target sum dips below 0, then return false.
 * When dividing S by 2, use // to get an integer. Non-integers cannot be used as indices.
 
 ### Recursive
