@@ -13,4 +13,6 @@ This solution uses O(k) space -- k of course being the size of the output. Inste
 The max-heap is effectively our working solution. If while iterating through the remainder of the array we encounter something that should be in the bottom k points, it is the max of the working solution that we need to remove (and replace with the new point that we found).
 
 #### Notes
+* In a problem in which you're trying to find the top or bottom k elements, seek to use O(k) space as opposed to O(n) space.
 * To use sqrt, it has to be imported, i.e. from math import sqrt.
+* When extracting the top element of a heap, often it is a tuple that is returned -- a key-value pair. If you want to get the value, make sure to index into it, i.e. node[1].
