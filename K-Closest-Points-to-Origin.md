@@ -1,4 +1,5 @@
 [LeetCode](https://leetcode.com/problems/k-closest-points-to-origin/)
+[Repl](https://repl.it/@thefireskater/KClosestPointsToOrigin)
 
 #### Naive Solution
 Create an instance of a min-heap. Insert all elements into the min-heap, computing their distance from the origin and using it as the key for the min-heap. Then extract the top k elements.
