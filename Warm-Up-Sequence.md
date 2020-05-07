@@ -16,3 +16,6 @@ Graphs
 
 Recursion
 * [Fibonacci Sequence](https://repl.it/@thefireskater/FibonacciSequence)
+
+#### Pitfalls
+* Be wary of testing a variable for falsity. If the variable is a number, then 0 evaluates to False. So if your intention is to check for None, then checking for falsity will ensnare the aforesaid false positive. Checking for falsity is great when testing lists, for which None and [] often need to be handled the same way.
